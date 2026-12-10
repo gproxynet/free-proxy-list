@@ -32,3 +32,4 @@ Public proxies are **unstable and unreliable by nature** — they die within min
 
 ---
 *Auto-generated every 30 minutes. Do not edit by hand.*
+http://66.252.54.34:80
