@@ -1,1 +1,1 @@
-[{"proxy" : "167.99.3.26:6851", "protocol" : "http", "country" : "US", "latency_ms" : 1395, "checked_at" : "2026-12-12T03:53:52Z"}, {"proxy" : "18.224.94.46:443", "protocol" : "http", "country" : "US", "latency_ms" : 1553, "checked_at" : "2026-12-12T03:36:34Z"}]
+[{"proxy" : "167.99.3.26:5703", "protocol" : "http", "country" : "US", "latency_ms" : 911, "checked_at" : "2026-12-12T04:47:21Z"}, {"proxy" : "44.200.234.67:9090", "protocol" : "http", "country" : "US", "latency_ms" : 1317, "checked_at" : "2026-12-12T04:45:01Z"}]
