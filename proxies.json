@@ -1,1 +1,1 @@
-[]
+[{"proxy" : "190.97.252.37:999", "protocol" : "http", "country" : "VE", "latency_ms" : 6031, "checked_at" : "2026-12-13T17:28:27Z"}, {"proxy" : "200.94.24.131:999", "protocol" : "http", "country" : "MX", "latency_ms" : 1499, "checked_at" : "2026-12-13T17:03:47Z"}, {"proxy" : "38.210.201.192:999", "protocol" : "http", "country" : "MX", "latency_ms" : 8018, "checked_at" : "2026-12-13T17:13:57Z"}]
