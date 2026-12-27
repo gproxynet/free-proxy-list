@@ -2,7 +2,7 @@
 
 A small sample of live public proxies — HTTP, SOCKS4 and SOCKS5 — each verified by an automated checker and tagged with country and latency. **Refreshed every 30 minutes.**
 
-**Updated:** 2026-12-27 21:30 UTC · **Proxies in this sample:** 200 (HTTP 180 · SOCKS4 17 · SOCKS5 3)
+**Updated:** 2026-12-27 22:00 UTC · **Proxies in this sample:** 200 (HTTP 172 · SOCKS4 21 · SOCKS5 7)
 
 ## Files
 | File | Contents |
